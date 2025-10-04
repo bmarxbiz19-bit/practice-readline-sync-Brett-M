@@ -1,0 +1,26 @@
+/*npm install readline-sync*/
+
+let input = require('readline-sync');
+let name = input.question("What is your name: ");
+
+console.log("Name: " + name);
+
+let question1 = input.question("What is it called when words are wrapped in quotations?");
+
+console.log(question1);
+
+let question2 = input.question("What happens when you use Number() on a string?");
+
+console.log(question2);
+
+let question3 = input.question("What is it called when there are decimals after a number?");
+
+console.log(question3);
+
+let question4 = input.question("Is 'var' the best use of an operation today?");
+
+console.log(question4);
+
+let question5 = input.question("What conversion do we use when we have long digit numbers? (e.g. 29748379483938)");
+
+console.log(question5);
